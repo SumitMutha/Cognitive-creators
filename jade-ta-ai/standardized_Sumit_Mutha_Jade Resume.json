@@ -1,0 +1,213 @@
+{
+  "name": "",
+  "summary": "Senior technical analyst and developer with extensive experience in integration platforms (Dell Boomi, Celigo), web application development (PHP, ColdFusion), cloud storage and messaging (Azure Blob, Azure Service Bus), data integration (APIs, Snowflake), monitoring, root cause analysis, and team leadership. Experienced in designing integrations, developing and enhancing processes, preparing technical documentation, and performing deployments and testing.",
+  "experience": [
+    {
+      "project": "Infoblox Corporation",
+      "client": "Infoblox",
+      "role": "Software Developer",
+      "start_date": "2017-10-01",
+      "end_date": "2018-05-29",
+      "duration": "8 months",
+      "responsibilities": [
+        "Monitor issues and produce root cause analyses (RCAs) as required.",
+        "Troubleshoot and resolve issues in ColdFusion applications.",
+        "Develop new functionality in existing PHP and ColdFusion applications."
+      ],
+      "technologies": [
+        "ColdFusion",
+        "PHP"
+      ]
+    },
+    {
+      "project": "Riverbed",
+      "client": "Riverbed",
+      "role": "Technical Consultant",
+      "start_date": "2017-11-01",
+      "end_date": "2018-01-01",
+      "duration": "3 months",
+      "responsibilities": [
+        "Developed a PHP portal with comprehensive test cases.",
+        "Developed and tested inventory processes.",
+        "Created unit test case documentation."
+      ],
+      "technologies": [
+        "PHP",
+        "Unit testing"
+      ]
+    },
+    {
+      "project": "Pure Storage",
+      "client": "Pure Storage",
+      "role": "Technical Consultant",
+      "start_date": "2022-05-18",
+      "end_date": "2022-08-30",
+      "duration": "4 months",
+      "responsibilities": [
+        "Analyzed source data and systems; designed integration processes aligned with business requirements and existing Celigo workflows.",
+        "Collected data from multiple APIs and objects, caching data to form single transactions.",
+        "Implemented create/insert, update, delete, and upsert operations according to business needs and Celigo workflows.",
+        "Developed multiple integrations across source and target systems.",
+        "Prepared technical design documents, unit testing documents, and deployment plans.",
+        "Worked with XML, JSON, and flat-file data profiles."
+      ],
+      "technologies": [
+        "Celigo",
+        "APIs",
+        "XML",
+        "JSON",
+        "Flat files"
+      ]
+    },
+    {
+      "project": "Brown Advisory Support",
+      "client": "Brown Advisory",
+      "role": "Senior Technical Analyst",
+      "start_date": "2022-10-13",
+      "end_date": "Present",
+      "duration": "Ongoing since Oct 2022",
+      "responsibilities": [
+        "Produce root cause analyses (RCAs) for incidents.",
+        "Lead the team and deliver solutions within timelines.",
+        "Analyze existing process reporting and report errors.",
+        "Create ServiceNow tickets for incidents.",
+        "Continuously monitor Boomi Atoms and Molecules for integrations.",
+        "Monitor gateways in Boomi API Management."
+      ],
+      "technologies": [
+        "Dell Boomi",
+        "Boomi API Management",
+        "ServiceNow",
+        "Monitoring and alerting"
+      ]
+    },
+    {
+      "project": "VMware Support",
+      "client": "VMware",
+      "role": "Senior Technical Analyst",
+      "start_date": "2022-10-13",
+      "end_date": "2022-12-30",
+      "duration": "3 months",
+      "responsibilities": [
+        "Performed RCAs and collaborated between development and client teams.",
+        "Led the team to deliver solutions on schedule.",
+        "Analyzed process reporting and reported errors.",
+        "Created tickets in Jira and ServiceNow for incidents.",
+        "Continuously monitored Boomi Atoms and Molecules.",
+        "Monitored gateways in Boomi API Management."
+      ],
+      "technologies": [
+        "Dell Boomi",
+        "Jira",
+        "ServiceNow"
+      ]
+    },
+    {
+      "project": "Cavender's",
+      "client": "Cavender's",
+      "role": "Senior Technical Developer",
+      "start_date": "2023-02-14",
+      "end_date": "2023-11-30",
+      "duration": "10 months",
+      "responsibilities": [
+        "Developed and enhanced various Boomi processes.",
+        "Used SFTPv2 connector to fetch files and insert them into Azure Blob Storage based on file last modified date.",
+        "Implemented Buxton feeds: extracted data from Snowflake, generated Excel files, and uploaded to SFTP.",
+        "Implemented JE10 process: transferred data between CDW database tables and views and into CDW and Jesta databases.",
+        "Implemented TrueView feed: extracted data from Snowflake, produced Excel files, and delivered to SFTP.",
+        "Implemented image processing: retrieved images from Cloudinary and D365, performed lookups, downloaded and zipped images, and imported into D365.",
+        "Implemented pub/sub model to send data to Azure Service Bus and process subscriber data with listener processes.",
+        "Delivered various process enhancements."
+      ],
+      "technologies": [
+        "Dell Boomi",
+        "SFTP",
+        "Azure Blob Storage",
+        "Azure Service Bus",
+        "Snowflake",
+        "Cloudinary",
+        "Dynamics 365 (D365)",
+        "Databases (CDW, Jesta)"
+      ]
+    },
+    {
+      "project": "Nutanix",
+      "client": "Nutanix",
+      "role": "Senior Technical Developer",
+      "start_date": "2024-03-01",
+      "end_date": "2024-09-30",
+      "duration": "7 months",
+      "responsibilities": [
+        "Developed and enhanced various Boomi processes.",
+        "Worked on integrations involving Salesforce, NetSuite, and HTTP client connectors.",
+        "Implemented process improvements and enhancements."
+      ],
+      "technologies": [
+        "Dell Boomi",
+        "Salesforce",
+        "NetSuite",
+        "HTTP client connector"
+      ]
+    },
+    {
+      "project": "Marketing and Website Development Projects (multiple clients)",
+      "client": "Various",
+      "role": "Website Developer",
+      "start_date": null,
+      "end_date": "Ongoing",
+      "duration": "Continuous development and support",
+      "responsibilities": [
+        "Gathered requirements, performed analysis, designed solutions, and estimated effort.",
+        "Documented user requirements and developed specifications for customizations.",
+        "Designed website architecture and implemented site designs.",
+        "Customized organization profiles and permission sets as required.",
+        "Created pages for different services and lines of business.",
+        "Developed calculators for ROI and other business requirements.",
+        "Created templates for blogs, datasheets, case studies, and whitepapers.",
+        "Performed change set deployments across sandboxes and to production.",
+        "Wrote test classes for code coverage and performed unit testing.",
+        "Investigated and resolved existing site issues (maintenance)."
+      ],
+      "subprojects": [
+        "Jade Global Website Development",
+        "Kanverse Website Development",
+        "Xenon Website Development",
+        "Big Data Analytics Website Development",
+        "Jade Global Foundation Website Development",
+        "Old Jade Global Website Development and Maintenance"
+      ],
+      "technologies": [
+        "Salesforce (Workflow Rules, Validation Rules, Tasks, Email Alerts, Change Sets, Test Classes)",
+        "Web development"
+      ]
+    }
+  ],
+  "education": [],
+  "skills": [
+    "Dell Boomi (Atoms, Molecules, API Management)",
+    "Celigo",
+    "ColdFusion",
+    "PHP",
+    "Azure Blob Storage",
+    "Azure Service Bus",
+    "SFTP (SFTPv2)",
+    "Snowflake",
+    "Dynamics 365 (D365)",
+    "Cloudinary",
+    "Salesforce (Workflow Rules, Validation Rules, Permission Sets, Change Sets, Test Classes)",
+    "NetSuite",
+    "HTTP client connectors",
+    "APIs and API integration",
+    "XML",
+    "JSON",
+    "Flat files",
+    "Pub/Sub architectures",
+    "Unit testing and test case documentation",
+    "Technical design and deployment documentation",
+    "Root cause analysis (RCA)",
+    "ServiceNow",
+    "Jira",
+    "Data extraction and transformation",
+    "Excel generation and file processing"
+  ]
+}
